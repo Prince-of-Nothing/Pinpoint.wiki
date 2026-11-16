@@ -1,0 +1,25 @@
+**Pinpoint**
+
+- [Home](https://github.com/Prince-of-Nothing/Pinpoint/wiki)
+- [Repository](https://github.com/Prince-of-Nothing/Pinpoint)
+- [Quick start](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/QUICKSTART.md)
+- [Architecture](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/docs/ARCHITECTURE.md)
+- [ADRs](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/docs/adr/README.md)
+- [Security](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/docs/SECURITY.md)
+- [Deployment](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/docs/DEPLOYMENT.md)
+
+**Wiki sections**
+- [Getting started](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/README.md)
+- [Architecture and design](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/docs/ARCHITECTURE.md)
+- [Architecture (arc42)](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Architecture-Architecture-Decisions-Link)
+- [Components](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Components-01-Go-Backend)
+- [Database](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Database-Schema)
+- [SDLC](https://github.com/Prince-of-Nothing/Pinpoint/wiki/SDLC-00-Overview)
+- [UML](https://github.com/Prince-of-Nothing/Pinpoint/wiki/UML-01-System-Context)
+- [Explanation](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Explanation-Creative-And-Playful-Features)
+- [How-To](https://github.com/Prince-of-Nothing/Pinpoint/wiki/How-To-Deploy-For-Demonstration)
+- [Tutorials](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Tutorials-Index)
+- [Evidence](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Evidence-Database-Least-Privilege)
+- [Task 1 / thesis](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Task1-November-Project-Progress-And-Plan)
+- [Internal plans](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Superpowers-Plans-2026-11-13-Navigation-And-Map-Ui)
+- [Maps and OSM](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Maps-Osm-Feature-Parity)

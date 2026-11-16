@@ -1,0 +1,19 @@
+> **Wiki page.** Source: [`docs/evidence/README.md`](https://github.com/Prince-of-Nothing/Pinpoint/blob/2f39d4fbbbbf93a110cca27db43b5299396b6b04/docs/evidence/README.md). This is the canonical copy.
+
+# Evidence
+
+Reproducible evidence for the implemented MVP and its security controls
+(internship Tasks 5-7). Each file says how to regenerate it.
+
+| Evidence | What it shows | How to reproduce |
+|---|---|---|
+| [security-test-report.md](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Evidence-Security-Test-Report) | Every automated test grouped by security control, with coverage, lint, bandit and pip-audit results for a specific commit | `cd backend && python scripts/security_evidence.py` |
+| [database-least-privilege.md](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Evidence-Database-Least-Privilege) | The API's PostgreSQL role cannot alter the schema or tamper with the audit trail; client IPs survive the HTTPS proxy | Commands in the file, against `docker compose --profile https up` |
+| [web-client-e2e.md](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Evidence-Web-Client-E2e) | The real web client in headless Chromium: sharing, revocation, session resume, logout, XSS payload inert, no CSP violations | `node e2e/web-client-flow.js` |
+| [zap-baseline-1.2.1.md](https://github.com/Prince-of-Nothing/Pinpoint/wiki/Evidence-Zap-Baseline-1-2-1) | OWASP ZAP 2.17 baseline: 0 high/medium/low after COOP/COEP/CORP/Permissions-Policy headers; raw HTML/JSON/MD reports | Command in the file (Docker + `pinpoint-server` on 8080) |
+| CI (`.github/workflows/ci.yml`) | Lint, bandit, pip-audit, migrations up/check/down on PostgreSQL, tests with coverage on every push | GitHub Actions |
+
+See the [Security Control Register](https://github.com/Prince-of-Nothing/Pinpoint/blob/main/docs/reference/security-control-register.md)
+for how each control maps to its problem, implementation, tests and
+limitations.
+
